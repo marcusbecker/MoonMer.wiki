@@ -1,7 +1,7 @@
 # MoonMer
 ### É um Modelador de Entidades e Relacionamentos projetado para trabalhar com centenas de tabelas e múltiplos usuários.
 
-![](https://github.com/marcusbecker/MoonMer/blob/master/doc/pt/images/a1.png)
+![](https://github.com/marcusbecker/MoonMer/blob/master/doc/pt/images/print_7_0.png)
 
 MoonMer possui funcionalidades básicas de qualquer Modelador (como por exemplo: Mysql Workbench e CA Erwin), sendo possível modelar o Bancos de Dados com suas: Tabelas, Campos, Índices e relacionamentos. Com a vantagem de ter uma interface simples e intuitiva, além de utilizar o formato XML que permite independência de banco de dados:
 
